@@ -1,0 +1,106 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>contact</title>
+	<link rel="icon" type="image/x-icon" href="images/favicon 4.ico">
+<link href="styles.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+<form id="form1" name="form1" method="post">
+  <table width="200">
+    <tbody>
+      <tr>
+        <td colspan="4"><h1>Contact</h1></td>
+      </tr>
+      <tr>
+        <td><p><a href="index.html">Home</a></p></td>
+        <td><p><a href="gallery.html">Gallery</a></p></td>
+        <td><p><a href="accomplishment.html">Accomplishment</a></p></td>
+        <td><p><a href="contact.html">Contact</a></p></td>
+      </tr>
+      <tr>
+        <td colspan="3"><label for="name">Name:</label>
+        <input name="name" type="text" required="required" id="name" size="10" maxlength="20"></td>
+        <td><label for="lastname">Last name:</label>
+        <input name="lastname" type="text" required="required" id="lastname" size="15" maxlength="25"></td>
+      </tr>
+      <tr>
+        <td colspan="3"><label for="email">Email:</label>
+        <input name="email" type="email" required="required" id="email"></td>
+        <td><label for="password">Password:</label>
+        <input name="password" type="password" required="required" id="password"></td>
+      </tr>
+      <tr>
+        <td colspan="3"><label for="tel">Tel:</label>
+        <input name="tel" type="tel" id="tel" size="15" maxlength="20"></td>
+        <td><label for="address">Address:</label>
+        <input name="address" type="text" id="address" size="20" maxlength="30"></td>
+      </tr>
+      <tr>
+        <td colspan="3"><label for="birthday">Birthday:</label>
+        <input type="date" name="birthday" id="birthday"></td>
+        <td><label for="language">Language:</label>
+          <select name="language" required="required" id="language">
+            <option value="sp" selected="selected">Spanish</option>
+            <option value="en">English</option>
+            <option value="fr">French</option>
+            <option value="ge">German</option>
+            <option value="it">Italian</option>
+            <option value="ja">Japanise</option>
+        </select></td>
+      </tr>
+      <tr>
+        <td colspan="3"><p>Gender:</p>
+          <p>
+            <label>
+              <input name="Gender" type="radio" required="required" id="Gender_0" value="M">
+            Men</label>
+            <br>
+            <label>
+              <input name="Gender" type="radio" required="required" id="Gender_1" value="W">
+              Women</label>
+            <br>
+        </p></td>
+        <td><p>Hobbies:</p>
+          <p>
+            <label>
+              <input type="checkbox" name="hobbies" value="Read" id="Hobbies_3">
+            Play basquetball</label>
+            <br>
+            <label>
+              <input type="checkbox" name="hobbies" value="Videogames" id="Hobbies_1">
+            Play videogames</label>
+            <br>
+            <label>
+              <input type="checkbox" name="hobbies" value="Music" id="Hobbies_2">
+            Hear music</label>
+            <br>
+            <label>
+              <input type="checkbox" name="hobbies" value="Basquetball" id="Hobbies_0">
+            Read</label>
+            <br>
+            <label>
+              <input type="checkbox" name="hobbies" value="Run" id="Hobbies_4">
+            Go running</label>
+            <br>
+        </p></td>
+      </tr>
+      <tr>
+        <td colspan="3"><p>
+          <label for="comment">Comment:</label>
+        </p>
+          <p>
+            <textarea name="comment" cols="100" rows="6" id="comment"></textarea>
+        </p></td>
+        <td><input type="submit" name="submit" id="submit" value="Submit"></td>
+      </tr>
+      <tr>
+        <td colspan="4"><p>Copy Right 2025 Michael Jordan Official &copy;</p></td>
+      </tr>
+    </tbody>
+  </table>
+</form>
+</body>
+</html>
